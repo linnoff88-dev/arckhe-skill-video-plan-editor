@@ -12,7 +12,7 @@ opcional (motion graphics + b-roll flux2-klein).
 
 ## Pré-requisitos
 - CLI `vpe` instalado via pipx (`pipx install ~/projetos/skill-video-plan-editor --force`).
-- **Base de conhecimento** em `~/projetos/skill-video-plan-editor/knowledge/` — LEIA antes
+- **Base de conhecimento** em `~/projetos/arckhe-skill-video-plan-editor/knowledge/` — LEIA antes
   de planejar. É o vocabulário que dá talento à skill.
 
 ## Base de conhecimento (consultar nesta ordem de raciocínio)
