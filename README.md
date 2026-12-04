@@ -241,7 +241,7 @@ video_plan_editor/
 ```
 
 A camada de guardrails/validação é inspirada no fork
-[`linnoff88-dev/mcp-video`](https://github.com/linnoff88-dev/mcp-video) (Apache-2.0, de
+[`linnoff88-dev/mcp-video`](https://github.com/linnoff88-dev/arckhe-mcp-video) (Apache-2.0, de
 KyaniteLabs/mcp-video), que envolve FFmpeg + HyperFrames.
 
 ## Desenvolvimento
@@ -261,7 +261,7 @@ vpe scaffold "teste" --preset acao
   (Auto-Editor) + auto-highlights (padrão LAVE). ⏳ próximo.
 - **Clipes generativos** — Sora/Veo/Kling dirigidos pelo MDD (precisa de acesso). ⏳
 - **Render nativo Remotion** (plano → Tracks/Items) usando os
-  [**remotion-templates**](https://github.com/linnoff88-dev/remotion-templates) (81 componentes) como biblioteca
+  [**remotion-templates**](https://github.com/linnoff88-dev/arckhe-remotion-templates) (81 componentes) como biblioteca
   de archetypes por beat/`role` (`hook`→Intro/Title, `point`→Text/Charts, `broll`→Image/Carckhetic, `cta`→End
   Card) + export **OTIO `.otio`** p/ NLEs. ⏳
 
