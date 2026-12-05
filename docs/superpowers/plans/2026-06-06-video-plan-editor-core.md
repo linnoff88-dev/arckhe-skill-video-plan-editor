@@ -139,7 +139,7 @@ def _minimal_plan() -> EditPlan:
             transitions=[Transition.crossfade],
             music=Music(energy=0.3),
             captions=Captions(style=CaptionStyle.minimal),
-            color=Color(look=ColorLook.cARCKHÉtic),
+            color=Color(look=ColorLook.cinematic),
         ),
         output=Output(aspect=Aspect.landscape, duration_target_seconds=30.0),
         timeline=[
@@ -236,7 +236,7 @@ class CaptionStyle(str, Enum):
 class ColorLook(str, Enum):
     neutral = "neutral"
     punchy = "punchy"
-    cARCKHÉtic = "cARCKHÉtic"
+    cinematic = "cinematic"
 
 
 class Aspect(str, Enum):
@@ -461,7 +461,7 @@ PRESETS: dict[PresetName, PresetProfile] = {
         avg_cut_seconds=5.0, energy=0.3,
         transitions=(Transition.crossfade,),
         music_energy=0.35, caption_style=CaptionStyle.minimal,
-        color_look=ColorLook.cARCKHÉtic, default_aspect=Aspect.landscape,
+        color_look=ColorLook.cinematic, default_aspect=Aspect.landscape,
     ),
     PresetName.promo: PresetProfile(
         avg_cut_seconds=2.5, energy=0.7,
@@ -628,7 +628,7 @@ def _plan(timeline) -> EditPlan:
             transitions=[Transition.crossfade],
             music=Music(energy=0.3),
             captions=Captions(style=CaptionStyle.minimal),
-            color=Color(look=ColorLook.cARCKHÉtic),
+            color=Color(look=ColorLook.cinematic),
         ),
         output=Output(aspect=Aspect.landscape, duration_target_seconds=30.0),
         timeline=timeline,

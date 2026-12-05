@@ -45,7 +45,7 @@ class CaptionStyle(str, Enum):
 class ColorLook(str, Enum):
     neutral = "neutral"
     punchy = "punchy"
-    cARCKHÉtic = "cARCKHÉtic"
+    cinematic = "cinematic"
 
 
 class Aspect(str, Enum):

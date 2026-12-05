@@ -193,13 +193,13 @@ A composição de cada vídeo é autoral; estes arquivos são os blocos de const
 | `strategy/` | NARRATIVA — Viral5, Save the Cat, Hero, Hook-Value-CTA, hooks 3s, cases, formatos (Reels/VSL/Autoridade), templates, matriz, checklist |
 | `camera/vocabulary.md` | linguagem de câmera (ponte: vira prompt **e** parâmetro de motion) |
 | `storyboard.md` | **direção de cena** — conflito visual, câmera por função, continuidade sagrada, freeze final (**absorvido do MDD**) |
-| `prompting/` | expandir cada beat em prompt carckhetográfico; `clip-direction.md` = prompt-final + negativo |
-| `motion/` | eases carckhetográficos, recipes GSAP/CSS time-driven, texturas feTurbulence (grão/halação sem assets) |
-| `archetypes/` | cenas prontas (HTML+CSS+GSAP), ex.: `carckhetic-hero` |
+| `prompting/` | expandir cada beat em prompt cinematográfico; `clip-direction.md` = prompt-final + negativo |
+| `motion/` | eases cinematográficos, recipes GSAP/CSS time-driven, texturas feTurbulence (grão/halação sem assets) |
+| `archetypes/` | cenas prontas (HTML+CSS+GSAP), ex.: `cinematic-hero` |
 | `tokens.md` · `pacing.md` | identidade (paleta/fontes) e ritmo (word-by-word, pattern interrupt) |
 
 **Integração com o MDD** ([`mestre-direcao-dinamica`](#)): para beats
-`render_kind: generated_clip`/`generated_still`, a skill **delega a direção carckhetográfica
+`render_kind: generated_clip`/`generated_still`, a skill **delega a direção cinematográfica
 ao MDD** — que devolve storyboard painel-a-painel + prompt final + prompt negativo de
 qualidade de diretor. `video-plan-editor` é o **orquestrador** (estratégia → plano →
 execução); o MDD é o **motor de direção** dos beats generativos. Os princípios do MDD
@@ -262,7 +262,7 @@ vpe scaffold "teste" --preset acao
 - **Clipes generativos** — Sora/Veo/Kling dirigidos pelo MDD (precisa de acesso). ⏳
 - **Render nativo Remotion** (plano → Tracks/Items) usando os
   [**remotion-templates**](https://github.com/linnoff88-dev/arckhe-remotion-templates) (81 componentes) como biblioteca
-  de archetypes por beat/`role` (`hook`→Intro/Title, `point`→Text/Charts, `broll`→Image/Carckhetic, `cta`→End
+  de archetypes por beat/`role` (`hook`→Intro/Title, `point`→Text/Charts, `broll`→Image/Cinematic, `cta`→End
   Card) + export **OTIO `.otio`** p/ NLEs. ⏳
 
 ## Documentos

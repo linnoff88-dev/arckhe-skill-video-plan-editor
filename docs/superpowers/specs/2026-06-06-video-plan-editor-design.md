@@ -68,7 +68,7 @@ Base de código reaproveitada: fork `github.com/linnoff88-dev/mcp-video` (Apache
     "transitions": ["cut","crossfade","whip","zoom"],
     "music": { "energy": 0.0 },
     "captions": { "enabled": true, "style": "karaoke|block|minimal", "position": "?" },
-    "color": { "look": "neutral|punchy|cARCKHÉtic" }
+    "color": { "look": "neutral|punchy|cinematic" }
   },
   "output": {
     "aspect": "16:9|9:16|1:1",
