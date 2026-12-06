@@ -141,7 +141,7 @@ $ vpe resumo examples/exemplo-viral-pao.json
 3. **cta** (`s3`)
    - Headline: ARCKHÉ AI
    - Narração: Receita completa no arckhe ponto club.
-   - Legenda [18.0-20.0]: https://linnoff88-dev.github.io/arckhe-skill-video-plan-editor
+   - Legenda [18.0-20.0]: https://linnoff88-dev.github.io/arckhe-skill-video-plan-editor/
 ```
 
 Veja o plano completo de exemplo em [`examples/exemplo-viral-pao.json`](examples/exemplo-viral-pao.json).
